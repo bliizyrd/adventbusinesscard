@@ -44,6 +44,6 @@ Weight
 409.50g
 
 ## Screenshots
-[Schematic] (image_2026-12-17_214451132.png)
-[PCB] (image_2026-12-17_214503310.png)
-[3D] (image_2026-12-17_214521504.png)
+[Schematic](image_2026-12-17_214451132.png)
+[PCB](image_2026-12-17_214503310.png)
+[3D](image_2026-12-17_214521504.png)
